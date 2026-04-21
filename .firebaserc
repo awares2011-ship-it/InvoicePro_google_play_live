@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "new-pro-64833",
+    "prod": "new-pro-64833"
+  },
+  "targets": {},
+  "etags": {}
+}
